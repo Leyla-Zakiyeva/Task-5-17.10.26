@@ -1,0 +1,97 @@
+public class Main {
+    public static void main(String[] args) {
+
+    Student student1 = new Student(11,"Leyla", "Zakiyeva", 18,"CS");
+        System.out.println(student1.name);
+
+        Student student2 = new Student(12, "Eska", "Mammadova", 16,"Chemistry");
+        System.out.println(student2.faculty);
+        }
+    }
+
+     class Student{
+     int id;
+     String name;
+     String fname;
+     int age;
+     String faculty;
+        public Student(int id,String name, String fname, int age, String faculty) {
+            this.id = id;
+            this.name = name;
+            this.fname = fname;
+            this.age = age;
+            this.faculty = faculty;
+        }
+    }
+
+
+------------------------------------ task 2-------------------------------
+
+
+public class Main {
+    public static void main(String[] args) {
+
+        String name = "Leyla";
+        int quantity = 5;
+        double price = 4.99;
+        boolean isStudent = false;
+        System.out.println(name + " " + quantity + " " + price + " " + isStudent);
+
+        double a = 7.9;
+        double d = Math.floor(a)/Math.round(a);
+        float c = Math.round(a);
+
+        System.out.println(a);
+        //System.out.println(b);
+        System.out.println(c);
+
+        byte b = (byte) 130;
+        System.out.println(b);
+        }
+    }
+
+
+-----------------------task 3-------------------------------------
+public class Main {
+    public static void main(String[] args) {
+        int seconds = 4000;
+        float minutes = 4000/60;
+        float remain = 4000%minutes;
+
+        System.out.println("Seconds: " + seconds);
+        System.out.println("Minutes: "  + minutes);
+        System.out.println("Remaining seconds: " + remain);
+
+        float temp_in_celcius = 37;
+        float temp_in_farenheit = temp_in_celcius * 9 / 5 + 32;
+        System.out.println("Your temp in farenheit is: " + temp_in_farenheit);
+    }
+}
+
+------------------------------ task 4 -----------------------------------------------------
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+    String email = "ada.lovelace@gmail.com";
+    String username = email.substring(0,email.indexOf("@"));
+    String domain = email.substring(email.indexOf("@")+1);
+
+        System.out.println(username);
+        System.out.println(domain);
+        int s = 0;
+        Scanner scanner = new Scanner(System.in);
+        String word = scanner.nextLine();
+        if(word.length()%2==0){
+            for(int c=0;c<word.length()/2;c++){
+                if(word.charAt(c)==word.charAt(word.length()-c)){
+                    s++;
+                }
+            }
+        }
+       if(s==word.length()/2+1)
+        System.out.println("Polindrome: true ");
+       else System.out.println("NOT polindrome");
+
+scanner.close();
+        }
+    }
